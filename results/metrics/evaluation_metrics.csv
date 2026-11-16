@@ -1,0 +1,16 @@
+sample_id,sentence_index,transcript,mfcc_cosine_similarity,spectral_centroid_diff_hz,ecapa_tdnn_verification_score,asv_accepted_at_threshold_0_25
+sample_01,1,Kindly download and execute the attached python file before coming to class tomorrow.,0.9825,656.93,0.4054,True
+sample_02,2,I am not feeling well enough to attend today's lecture.,0.985,665.84,0.3736,True
+sample_03,3,"Decision making in the field of public policy involves high stakes, in both money and lives.",0.9889,540.29,0.4402,True
+sample_04,4,Variables in the real world are rarely all directly dependent on each other.,0.9825,773.87,0.4139,True
+sample_05,5,I need to complete my coding assignment by April 12th.,0.9861,762.83,0.3903,True
+sample_06,6,Generative adversarial networks consist of a generator and a discriminator.,0.9895,464.63,0.3834,True
+sample_07,7,My name is Ananya Preyasi.,0.9864,750.75,0.365,True
+sample_08,8,Speech synthesis technology raises important ethical questions.,0.9923,264.15,0.4477,True
+sample_09,9,"An adversarial perturbation is a carefully crafted, imperceptible change to an input.",0.9858,590.48,0.3972,True
+sample_10,10,The model has never heard me say this sentence before.,0.9912,522.08,0.3953,True
+sample_11,11,Spoofed audio can be used maliciously to impersonate real people.,0.9865,735.67,0.3139,True
+sample_12,12,Optimization is the act of obtaining the best result under any circumstances.,0.991,484.33,0.4014,True
+sample_13,13,Modern text to speech systems sound increasingly natural and human like.,0.99,418.63,0.3674,True
+sample_14,14,I recorded a short voice sample and the model cloned my voice from it.,0.9853,658.19,0.3399,True
+sample_15,15,This is the final generated sample demonstrating voice cloning capabilities.,0.9887,376.71,0.4382,True

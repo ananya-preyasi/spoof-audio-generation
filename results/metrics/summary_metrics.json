@@ -1,0 +1,22 @@
+{
+  "total_samples": 15,
+  "mean_mfcc_cosine_similarity": 0.9874,
+  "mean_spectral_centroid_diff_hz": 577.69,
+  "mean_ecapa_tdnn_verification_score": 0.3915,
+  "asv_threshold": 0.25,
+  "asv_acceptance_rate_percent": 100.0,
+  "acoustic_characteristics_comparison": {
+    "lj_speech_reference": {
+      "spectral_centroid_hz": 2254.35,
+      "zero_crossing_rate": 0.2071
+    },
+    "target_voice_recording": {
+      "spectral_centroid_hz": 2014.98,
+      "zero_crossing_rate": 0.1516
+    },
+    "generated_sample_01": {
+      "spectral_centroid_hz": 1358.05,
+      "zero_crossing_rate": 0.0916
+    }
+  }
+}

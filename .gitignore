@@ -1,0 +1,55 @@
+# Python bytecode & cache
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.pytest_cache/
+
+# Virtual environments
+venv/
+.venv/
+env/
+ENV/
+build/
+dist/
+*.egg-info/
+
+# Jupyter Notebook checkpoints
+.ipynb_checkpoints/
+*/.ipynb_checkpoints/
+
+# Audio data & personal voice recordings (Privacy & Biometrics Protection)
+*.m4a
+*.mp3
+*.flac
+*.ogg
+my_voice*
+my_voice.wav
+my_voice_processed.wav
+converted_wav.wav
+samples/*.wav
+
+# Model checkpoints & large weights
+models/
+spkrec-*
+spkrec-xvect/
+spkrec-ecapa/
+*.ckpt
+*.pt
+*.pth
+*.bin
+*.safetensors
+
+# Large datasets & archive downloads
+*.tar.bz2
+*.tar.gz
+*.zip
+ljspeech.tar.bz2
+LJSpeech-*/
+ljspeech_samples/
+final_outputs/
+final_outputs.zip
+
+# OS metadata
+.DS_Store
+Thumbs.db

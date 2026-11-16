@@ -1,0 +1,30 @@
+# Core Deep Learning Framework
+torch>=2.0.0
+torchaudio>=2.0.0
+
+# Speech Synthesis & Transformers
+transformers>=4.30.0
+tokenizers>=0.13.0
+huggingface-hub>=0.15.0
+datasets>=2.14.0
+
+# Speaker Recognition & Embeddings
+speechbrain>=1.0.0
+hyperpyyaml>=0.0.1
+ruamel.yaml>=0.17.28
+
+# Audio Processing & Feature Extraction
+librosa>=0.10.0
+soundfile>=0.12.1
+pydub>=0.25.1
+
+# Numerical Computing & Data Analysis
+numpy>=1.23.0
+pandas>=2.0.0
+scipy>=1.10.0
+
+# Visualization
+matplotlib>=3.7.0
+
+# Jupyter Environment (for running the notebook)
+ipython>=8.0.0
