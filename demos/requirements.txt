@@ -1,0 +1,8 @@
+torch
+transformers>=4.40
+sentencepiece
+speechbrain>=1.0
+librosa>=0.10
+soundfile
+matplotlib
+gradio>=4.0

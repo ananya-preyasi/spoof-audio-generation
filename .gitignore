@@ -53,3 +53,8 @@ final_outputs.zip
 # OS metadata
 .DS_Store
 Thumbs.db
+
+# Downloaded model weights and run outputs
+pretrained_models/
+outputs/
+.gradio/
