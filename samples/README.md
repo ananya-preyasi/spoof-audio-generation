@@ -8,7 +8,7 @@ This directory contains information and metadata regarding the **15 synthetic sp
 
 All samples were generated using the following pipeline:
 - **Acoustic Model**: Pretrained Microsoft SpeechT5 (`microsoft/speecht5_tts`).
-- **Speaker Conditioning**: 512-dimensional x-vector embedding extracted from reference speech using SpeechBrain (`speechbrain/spkrec-xvect-voxceleb`).
+- **Speaker Conditioning**: 512-dimensional, L2-normalised x-vector embedding extracted from reference speech using SpeechBrain (`speechbrain/spkrec-xvect-voxceleb`).
 - **Neural Vocoder**: Pretrained SpeechT5 HiFi-GAN (`microsoft/speecht5_hifigan`) converting intermediate mel-spectrograms into time-domain waveforms.
 - **Audio Format**: 16,000 Hz (16 kHz), 16-bit PCM, single-channel (mono) WAV.
 
@@ -39,36 +39,15 @@ Below is the complete list of 15 generated samples, their corresponding transcri
 
 ---
 
-## 3. How to Obtain or Regenerate Samples Locally
+## 3. How to Regenerate the Samples
 
-To generate or regenerate the audio samples from Python without using the notebook:
-
-```python
-import torch
-from src.speaker_embedding import extract_speaker_embedding
-from src.speech_generation import load_tts_pipeline, generate_samples
-
-device = "cuda" if torch.cuda.is_available() else "cpu"
-
-# 1. Extract speaker embedding from a preprocessed reference audio
-speaker_embedding = extract_speaker_embedding(
-    audio_path="path/to/reference_voice_preprocessed.wav",
-    device=device
-)
-
-# 2. Load TTS components
-processor, model, vocoder = load_tts_pipeline(device=device)
-
-# 3. Generate all 15 samples into the samples/ directory
-generate_samples(
-    speaker_embedding=speaker_embedding,
-    output_dir="samples/",
-    processor=processor,
-    model=model,
-    vocoder=vocoder,
-    device=device
-)
+```bash
+python scripts/run_experiment.py --voice path/to/my_voice.m4a --out outputs
 ```
+
+This writes `outputs/samples/sample_01.wav` to `sample_15.wav`, plus `results.csv`, `summary.json`
+and the charts. Your numbers will differ slightly from the table above: the cleaned code
+L2-normalises the speaker embedding and leaves the noise step off by default.
 
 ---
 
